@@ -26,6 +26,7 @@ List of (awesome) Rust libraries for Robotics. If you know something awesome (or
 
 * [bonsai-bt](https://github.com/Sollimann/bonsai) - A Behavior Tree implementation in Rust
 * [crossflow](https://github.com/open-rmf/crossflow) - A petri-net like library for bevy.
+* [haud](https://github.com/darg-labs/haud) - Safety shield for robot policies: rules written as answer-set denials (or plain English) are checked before every action, and unsafe actions are blocked or replaced. Python bindings and a Gymnasium wrapper.
 
 ## Framework
 * [Cerulion](https://github.com/cerulion-inc/cerulion) - Rust robot runtime with zero-copy shared memory and a graph-aware scheduler. A 1 MiB round trip takes 4.08 µs for native nodes and 11.12 µs for ROS 2 Jazzy over rmw_cerulion, against 10,952 µs for stock ROS 2 Jazzy (medians, one Linux x86-64 desktop, 100 Hz, Sep 2026). Re-executes supported native recordings against new code, with an exit code for CI.
@@ -80,6 +81,7 @@ List of (awesome) Rust libraries for Robotics. If you know something awesome (or
 * [wgpu_rt_lidar](https://github.com/arjo129/wgpu_rt_lidar) - A rust implementation of raytracing based lidars.
 * [MuJoCo-rs](https://github.com/davidhozic/mujoco-rs) - High-level safe Rust wrappers around [MuJoCo](https://github.com/google-deepmind/mujoco), a general purpose physics simulator/engine.
 * [botsim](https://github.com/radevgit/botsim) - Warehouse robot fleet simulator.
+* [WareMax](https://github.com/darg-labs/waremax) - Deterministic discrete-event simulator of robotic mobile fulfilment warehouses, with Gymnasium environments for the robot-dispatching decision.
 
 ## Visualization
 
