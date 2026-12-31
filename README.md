@@ -59,6 +59,10 @@ List of (awesome) Rust libraries for Robotics. If you know something awesome (or
 * [sophus-rs](https://github.com/sophus-vision/sophus-rs) - Geometry library for robotics with Lie groups (SO3, SE3), splines, and automatic differentiation
 * [factrs](https://github.com/rpl-cmu/factrs) - Factor graph optimization library for robotics
 
+## State Estimation
+
+* [GekkZero](https://github.com/GekkGo/gekkzero) - GNSS and inertial sensor fusion for vehicle positioning, with a `no_std` core and deterministic MCAP replay.
+
 ## Path Planning
 
 *Path planning libraries.*
