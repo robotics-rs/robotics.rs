@@ -128,6 +128,7 @@ List of (awesome) Rust libraries for Robotics. If you know something awesome (or
 * [leptrino-force-torque-sensor](https://github.com/Amelia10007/leptrino-force-torque-sensor-rs) - Leptrino 6-axis force sensor driver
 * [realsense-rust](https://github.com/Tangram-Vision/realsense-rust) - RealSense Bindings for Rust
 * [ethercrab](https://github.com/ethercrab-rs/ethercrab) - Pure Rust EtherCAT MainDevice supporting `std` and `no_std` environments
+* [odrive-rust](https://github.com/umi-eng/odrive-rust/) - ODrive CAN bus motor driver for Rust
 
 ## Vision
 
